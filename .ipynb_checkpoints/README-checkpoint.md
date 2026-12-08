@@ -1,15 +1,21 @@
 # Final Project for GR6901, Research Computing for Earth Sciences
 
 ## Scientific Question
-The scientific question I would like to answer is ~ something about nitrous oxide (N2O) emissions from agricultural soil ~
+This projects looks at emissions of nitrous oxide ($N_{2}O$) from agricultural soil in the United States.
 
-## Datasets
-I will use two publicly-available datasets for my project. 
+## Dataset
+This project examines the publicly-available meta dataset ["Soil Nitrous Oxide Emissions Data for Estimating soil N2O emissions induced by organic and inorganic fertilizer inputs using a Tier-2, regression-based meta-analytic approach for U.S. agricultural lands"](https://doi.org/10.13012/B2IDB-9808669_V1).
 
-1) Soil N₂O Emissions in Organic Farming Systems: A North American Meta-Dataset https://doi.org/10.7916/q0np-1w51
-2) Soil Nitrous Oxide Emissions Data for Estimating soil N2O emissions induced by organic and inorganic fertilizer inputs using a Tier-2, regression-based meta-analytic approach for U.S. agricultural lands https://doi.org/10.13012/B2IDB-9808669_V1
+To complete my analysis, some other data files are also used:
 
-## Intended Analysis
-1) I first will plot the spatial distrubution of the study sites included in the dataset to see 
+- A csv of US counties and their coordinates posted on [GitHub](https://gist.github.com/russellsamora/12be4f9f574e92413ea3f92ce1bc58e6)
+- A GeoTIFF of the 33 simplified global AEZs at 5 arc-minute resolution from the
+[FAO Data Viewer](https://gaez.fao.org/pages/data-viewer)
+- A shapefile of the United States from the [US Census Bureau](https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html)
 
-## Intended Outcomes
+## Analysis
+First, I want to see what kind of data is included in the meta-dataset. I plot the study locations on a map of agro-ecosystem zones (AEZs) to recreate a figure from the meta-analysis paper, and then make other plots to see the types of crops represented in the dataset and the spread of several soil variables among observations in the dataset.
+
+Second, I want to use the data itself to look at drivers of agricultural soil $N_{2}O$ emissions, such as tillage practices, soil texture, and fertilizer type. 
+
+## Outcomes
